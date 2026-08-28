@@ -65,4 +65,15 @@ where your SteamID would be says what is wrong instead.
 ---
 
 This repository holds **downloads only**. The game's source is kept elsewhere.
-Kenney assets under CC0; engine is [Godot](https://godotengine.org) 4.6.3 (MIT).
+Engine is [Godot](https://godotengine.org) 4.6.3 (MIT).
+
+Every model, texture and sound in the clips above is by
+**[Kenney](https://kenney.nl/assets)**, released **CC0 1.0** — free for anything,
+no attribution required. The city is
+[City Kit · Roads](https://kenney.nl/assets/city-kit-roads) and
+[City Kit · Commercial](https://kenney.nl/assets/city-kit-commercial), the
+characters are [Mini Characters](https://kenney.nl/assets/mini-characters), the
+guns are the [Blaster Kit](https://kenney.nl/assets/blaster-kit), and the fort
+panels wear [Prototype Textures](https://kenney.nl/assets/prototype-textures)
+and [Retro Textures · Fantasy](https://kenney.nl/assets/retro-textures-fantasy)
+with [Splat Pack](https://kenney.nl/assets/splat-pack) team marks.
