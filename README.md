@@ -26,17 +26,39 @@ diorama the menu plays behind itself, so nothing in them is staged art.
 
 ## Playing together
 
-`PLAY ALONE` needs no network at all. To play together, one player hosts and
-reads out an address; the other types it into `JOIN` — **before** the host
-starts the match, since late joining is not implemented yet.
+**PLAY ALONE** is the first button on the lobby and needs no network at all.
 
-The game speaks UDP on port 27015 and has no relay, so the host has to be
-reachable: a [Tailscale](https://tailscale.com) tailnet, the same LAN, or a
-forwarded port.
+Everything else goes over **Steam**, and only over Steam: both of you need it
+running and signed in, and Valve's relay does the rest — it punches NAT and
+carries the session when it cannot, so it works from a sofa in another country
+with nothing forwarded and nothing installed beyond Steam itself. There is no
+address to type, no port to open and no router to understand.
+
+One of you presses **HOST A SESSION**, then **INVITE A FRIEND**, then **INVITE**
+beside their name. It arrives as an ordinary Steam invitation, works whether or
+not they have the game open, and accepting it drops them straight into your
+session.
+
+It works from the other end too. **STEAM FRIENDS** puts a **JOIN** button beside
+anyone hosting right now, and **OPEN SESSIONS** lists everyone else playing,
+friend or not. If you would rather read a number out, your SteamID is at the
+bottom of the lobby the whole time and the **STEAM ID** box takes it.
+
+Then start the match — and wait until you both see each other in the roster
+first, because late joining is refused on purpose.
+
+Without Steam the session controls are greyed rather than hidden, and the line
+where your SteamID would be says what is wrong instead.
 
 ## Known limits
 
-- No late joining — join before the match starts.
+- **Both of you need the same version.** The map is generated from a seed, so
+  two builds that disagree about the generator build different cities from the
+  same number — a session refuses a peer on another version and names both.
+  Rows in OPEN SESSIONS say `NEEDS <version>` before you click.
+- **No late joining** — join before the host starts the match.
+- **Steam is the only way to play together.** No LAN, no direct IP; a player
+  without Steam gets PLAY ALONE.
 - Movement is authored by each client, so play with people you trust.
 - Builds are unsigned; some antivirus false-positives Godot exports.
 
