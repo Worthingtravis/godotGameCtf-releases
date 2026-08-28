@@ -3,6 +3,8 @@
 Builds of a two-team capture-the-flag shooter with a build phase: fortify with
 gravity-gun panels, then fight over the flags.
 
+![A player clears their own fort wall, swaps to a rifle and sprints past](media/assault.gif)
+
 **[Download the latest release](../../releases/latest)**
 
 - **Windows** — unzip, run `GodotGameCtf.exe`. SmartScreen will warn that the
@@ -10,6 +12,17 @@ gravity-gun panels, then fight over the flags.
 - **Linux** — unzip, `chmod +x GodotGameCtf.x86_64`, run it.
 
 Controls are in the `README.txt` beside the binary.
+
+## What a match looks like
+
+Every clip here is the game's own front door recorded as it runs — the same
+diorama the menu plays behind itself, so nothing in them is staged art.
+
+| | |
+|---|---|
+| ![Two players building a fort out of panels at a crossing](media/build.gif) | **Build.** Panels come out of a gravity gun on a budget. Aim one, tip it onto a fort angle, freeze it. Blocks are indestructible while the clock runs. |
+| ![Two players trading fire either side of a fort wall](media/standoff.gif) | **Fight.** The shutter comes down, the fort stops being immune, and the only way into somebody's wall is through it — or a five second hold in front of it. |
+| ![A player fires a rocket at their feet and lands on a shop roof](media/rocket.gif) | **Get above it.** A rocket at your own feet costs a slice of health and buys a roof. Height is a route the fort was not built against. |
 
 ## Playing together
 
