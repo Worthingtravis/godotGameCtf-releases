@@ -24,6 +24,50 @@ diorama the menu plays behind itself, so nothing in them is staged art.
 | ![Two players trading fire either side of a fort wall](media/standoff.gif) | **Fight.** The shutter comes down, the fort stops being immune, and the only way into somebody's wall is through it — or a five second hold in front of it. |
 | ![A player fires a rocket at their feet and lands on a shop roof](media/rocket.gif) | **Get above it.** A rocket at your own feet costs a slice of health and buys a roof. Height is a route the fort was not built against. |
 
+## The two cities
+
+Three modes, two cities, and which city you get is part of what the mode is —
+a capture map has to be mirrored or the two halves are not the same problem,
+and a free-for-all map must not be, or half of it is the other half learned
+twice.
+
+Both are generated from a seed rather than drawn by hand, so the shots below
+are one city each out of many: which buildings go up, and the trees, planters
+and parked clutter scattered between them, are all drawn from the number. What
+does not change is the shape of the place — where the flags are, and how many
+ways there are between them.
+
+### Capture the flag
+
+| | |
+|---|---|
+| ![Overhead view of the civic city: two flag roundabouts at opposite ends, a grid of streets between them](media/city-civic-plan.png) | ![Street level beside a flag on its roundabout, with a side road running past it](media/city-civic-flag.png) |
+
+A junction every few modules, and a flag sitting on a roundabout at each end.
+That is the whole design: a wall built across a street is something an attacker
+goes **around** rather than a gate across the only way in, so the way to the
+enemy flag is a choice of routes rather than one long exposed run. Fortifying
+here buys time and angles instead of a door.
+
+### Free for all, and the siege
+
+| | |
+|---|---|
+| ![Overhead view of the open city: an unmirrored grid of blocks running to a skyline](media/city-open-plan.png) | ![Street level at a junction, a parked van in the foreground and towers at the end of the avenue](media/city-open-street.png) |
+
+No ends, no objective and nothing to defend, so the map is not mirrored and does
+not need to be — the question it has to answer is whether you can be seen
+coming. The same city holds the zombie siege, where the thing walking up the
+avenue is not another player.
+
+## The cast
+
+![Twenty-four playable characters, each vaulting the same fort wall at the same instant](media/roster.gif)
+
+Twenty-four bodies, every one of them doing the same vault at the same instant
+so they can actually be compared. Pick one in the lobby; it is cosmetic, and
+the hitbox is the same whichever you wear.
+
 ## Playing together
 
 **PLAY ALONE** is the first button on the lobby and needs no network at all.
