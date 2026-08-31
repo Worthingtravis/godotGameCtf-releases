@@ -31,17 +31,19 @@ a capture map has to be mirrored or the two halves are not the same problem,
 and a free-for-all map must not be, or half of it is the other half learned
 twice.
 
-Both are generated from a seed rather than drawn by hand, so the shots below
-are one city each out of many: which buildings go up, and the trees, planters
-and parked clutter scattered between them, are all drawn from the number. What
-does not change is the shape of the place — where the flags are, and how many
-ways there are between them.
+Both are **generated from a seed** rather than drawn by hand, and the overheads
+below are that happening: each one is the same city built from six different
+numbers, a second apart. Which buildings go up, how the blocks are painted, and
+the trees, planters and parked clutter between them are all dealt from the
+number. What never moves is the shape of the place — where the flags are, and
+how many ways there are between them — because that is the map, and the rest is
+the furniture.
 
 ### Capture the flag
 
 | | |
 |---|---|
-| ![Overhead view of the civic city: two flag roundabouts at opposite ends, a grid of streets between them](media/city-civic-plan.png) | ![Street level beside a flag on its roundabout, with a side road running past it](media/city-civic-flag.png) |
+| ![The civic city rebuilt from six different seeds, one a second: the two flag roundabouts stay put while every block between them changes](media/city-civic-seeds.gif) | ![Street level beside a flag on its roundabout, with a side road running past it](media/city-civic-flag.png) |
 
 A junction every few modules, and a flag sitting on a roundabout at each end.
 That is the whole design: a wall built across a street is something an attacker
@@ -49,16 +51,45 @@ goes **around** rather than a gate across the only way in, so the way to the
 enemy flag is a choice of routes rather than one long exposed run. Fortifying
 here buys time and angles instead of a door.
 
-### Free for all, and the siege
+### Free for all, and the siege — one city, shared
 
 | | |
 |---|---|
-| ![Overhead view of the open city: an unmirrored grid of blocks running to a skyline](media/city-open-plan.png) | ![Street level at a junction, a parked van in the foreground and towers at the end of the avenue](media/city-open-street.png) |
+| ![The open city rebuilt from six different seeds, one a second: the grid holds while the blocks, the parks and the paintwork are all redealt](media/city-open-seeds.gif) | ![Street level at a junction, a parked van in the foreground and towers at the end of the avenue](media/city-open-street.png) |
 
 No ends, no objective and nothing to defend, so the map is not mirrored and does
 not need to be — the question it has to answer is whether you can be seen
 coming. The same city holds the zombie siege, where the thing walking up the
 avenue is not another player.
+
+## The siege
+
+The third mode is co-op, and it is the one that does not look like the other
+two. There is no enemy team — there is a wall you built, a street, and a wave
+that walks up it every night.
+
+The day is the lull: the sun is up, the counters are open, and you spend it
+putting panels across the road and deciding where the door goes. Then the light
+goes and the wave arrives, and the fort stops being an arrangement of panels
+and becomes the only thing between you and the street.
+
+| | |
+|---|---|
+| ![Two players posted behind a finished fort wall with a doorway between its two segments, in daylight](media/fort.gif) | **The fort, in the lull.** A wall with no way through it is a wall you cannot get out of either, so a fort here is two segments and a door. Nothing is attacking it yet, which is the only time that is true. |
+| ![A player sprinting away down a dark street with three undead closing from behind the camera](media/chased.gif) | **Being chased.** They do not shoot and they do not stop. The three kinds are not reskins — a skeleton is quicker and dies sooner, a vampire is slower and hits nearly twice as hard — and they are drawn at different sizes so you can tell which is coming. |
+| ![Two players firing from the pavement at five undead coming up the street toward a broken wall](media/horde.gif) | **Holding the line.** The wave arrives all at once rather than in a queue. Killing four and letting the fifth through is not holding anything, which is why the line pays more than the bodies in it. |
+| ![Two undead chewing through the bottom course of a fort wall, the panels burnt nearly black](media/gnaw.gif) | **They eat the wall.** Anything that cannot reach you goes through what is between you instead. Panels darken toward soot as they go, so you can read a wall that is nearly through from across the map — and repair it before it is. |
+
+## Gold, and what it buys
+
+Every night is also a shopping trip, and this is the loop the whole mode turns
+on: the city is full of containers, the containers are full of gold, and the
+gold is three doors down being turned into ammunition.
+
+| | |
+|---|---|
+| ![A lit market stall with a parasol in a dark street, a trader behind the counter and a player stood at it](media/market.gif) | **The counters stay open at night.** Guns are a daylight trade, but ammunition is what the night is *about* — a shutter across the only place to buy rounds turns a wave into a countdown you cannot act on. Prices go up after dark. What changes is that the stall becomes the lit thing in a dark street: a landmark you can run at. |
+| ![A player opening a gold container on one side of a junction while another buys at a lit stall opposite](media/scavenge.gif) | **Crack a container, spend it across the road.** Containers are colour-coded by what is in them — green, purple, gold — so the choice of which one to open is made from across the street, while something is walking toward you. Holding one open takes time you may not have. |
 
 ## The cast
 
